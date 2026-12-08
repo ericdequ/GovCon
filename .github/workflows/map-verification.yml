@@ -56,7 +56,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: node --test scripts/map-runtime.test.mjs
+      - run: node --test scripts/map-runtime.test.mjs scripts/map-procurement.test.mjs
       - run: node scripts/verify-map-assets.cjs .
       - if: ${{ hashFiles('scripts/map-live-api.test.cjs') != '' }}
         run: node scripts/map-live-api.test.cjs

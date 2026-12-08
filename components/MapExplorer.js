@@ -42,7 +42,7 @@ function popupContent(point, category) {
   if (href) {
     const link = append(
       'a',
-      'Open source ↗',
+      point.linkLabel || 'Open source ↗',
       'display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:#2563eb'
     )
     link.href = href
@@ -441,7 +441,7 @@ function MapExplorerView({ data }) {
                   rel="noopener noreferrer"
                   className="mt-2 inline-block text-sm font-medium text-blue-600 dark:text-blue-300"
                 >
-                  Open source ↗
+                  {point.linkLabel || 'Open source ↗'}
                 </a>
               )}
             </article>
