@@ -22,7 +22,7 @@ const mapData = {
     { id: 'city', label: 'City', color: '#14b8a6', glyph: '🏙️' },
   ],
   points: [
-    { id: 'region-us', title: 'United States', lat: 39.8283, lng: -98.5795, category: 'country', blurb: 'The national region — the top of the civic ladder.', facts: { Tier: 'country', Code: 'US' } },
+    { id: 'region-us', title: 'United States', lat: 39.8283, lng: -98.5795, category: 'country', url: 'https://sam.gov/', linkLabel: 'National procurement portal ↗', blurb: 'The national region — the top of the civic ladder.', facts: { Tier: 'country', Code: 'US' } },
     { id: 'region-tx', title: 'Texas', lat: 31.9686, lng: -99.9018, category: 'state', url: 'https://comptroller.texas.gov/purchasing/', linkLabel: 'State contracting site ↗', blurb: 'A state region anchored on Austin.', facts: { Tier: 'state', Contracting: 'Comptroller — State Purchasing', Capital: 'Austin', County: 'Travis County' } },
     { id: 'region-ca', title: 'California', lat: 36.7783, lng: -119.4179, category: 'state', url: 'https://caleprocure.ca.gov/', linkLabel: 'State contracting site ↗', blurb: 'A state region anchored on Sacramento.', facts: { Tier: 'state', Contracting: 'Cal eProcure (DGS)', Capital: 'Sacramento', County: 'Sacramento County' } },
     { id: 'region-tn', title: 'Tennessee', lat: 35.5175, lng: -86.5804, category: 'state', url: 'https://www.tn.gov/generalservices/procurement.html', linkLabel: 'State contracting site ↗', blurb: 'A state region anchored on Nashville.', facts: { Tier: 'state', Contracting: 'Central Procurement Office', Capital: 'Nashville', County: 'Davidson County' } },
