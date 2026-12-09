@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Specify the location of the sitemap
-Sitemap: https://www.GovCon.com/sitemap.xml
+Sitemap: https://www.govcon.me/sitemap.xml
 
 # Disallow crawling of specific directories or files
 Disallow: /admin/
