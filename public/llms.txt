@@ -1,0 +1,18 @@
+# Gov Con
+
+> The guide to government contracting.
+
+Gov Con's guide to government contracting.
+
+## Start here
+
+- [Home](https://www.govcon.me/): the newest articles
+- [All articles](https://www.govcon.me/blog): every post, newest first
+- [Tags](https://www.govcon.me/tags): articles grouped by topic
+- [Map](https://www.govcon.me/map): a visual map of the topics covered and how they connect
+- [About](https://www.govcon.me/about): who writes this and why
+- [Projects](https://www.govcon.me/projects): related projects and sites
+
+## Optional
+
+- [Sitemap](https://www.govcon.me/sitemap.xml): every article URL
