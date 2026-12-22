@@ -13,6 +13,12 @@ async function getJson(url, signal) {
 
 export default async function handler(req, res) {
   const bbox = req.query.bbox
+  // Four numbers and nothing else. Text from the address bar must never become part of the
+  // request this route sends on.
+  if (bbox !== undefined && !/^-?\d{1,3}(\.\d{1,8})?(,-?\d{1,3}(\.\d{1,8})?){3}$/.test(String(bbox))) {
+    res.setHeader('Cache-Control', 'no-store')
+    return res.status(400).json({ error: 'bbox must be four numbers', points: [] })
+  }
   try {
     // One deadline covers both concurrent requests and their response bodies.
     // A failed local county query must not cache an incomplete viewport for a week.
