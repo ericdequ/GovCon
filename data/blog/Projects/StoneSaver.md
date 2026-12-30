@@ -16,7 +16,7 @@ tags:
   ]
 draft: false
 summary: 'Revolutionize the way we shape stone—this AI‑enhanced stone shaper scans boulders and slabs to produce perfect pyramid blocks, artistic monoliths, and modular masterpieces from marble and granite.'
-images: ['https://www.rics-notebook.com/articleimage/Energy/PrismPanel.png']
+images: ['https://www.govcon.me/articleimage/shared/rics-notebook/articleimage/Energy/PrismPanel.webp']
 ---
 
 ## 🏗️ Stone, Scanned and Strategized

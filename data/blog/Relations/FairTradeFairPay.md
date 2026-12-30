@@ -5,7 +5,7 @@ date: '2025-04-14'
 tags: ['American Manufacturing', 'Economic Strategy', 'Tax Policy', 'Small Business Empowerment', 'Global Trade', 'Industrial Innovation']  
 draft: false  
 summary:  'A compelling case for why tax cuts and innovation grants—not punitive tariffs—are the key to revitalizing American manufacturing. This piece explores a strategic economic vision that empowers businesses, strengthens global ties, and avoids the collateral damage of protectionism.'  
-images: ['https://www.govcon.me/articleimage/Relations/IndustrialRevival.png']
+images: ['https://www.govcon.me/articleimage/Relations/IndustrialRevival.webp']
 ---
 
 # Reshoring with Wisdom: Why Tax Cuts, Not Tariffs, Will Rebuild American Industry
@@ -95,5 +95,5 @@ This is how we **rebuild American manufacturing**—not by looking backward to e
 When We Connect Globally, Energy Flows Effortlessly!
 
 
-[![Dont Starve our Own Nation](/articleimage/Relations/IndustrialRevival.png 'How Globalization Solves Starvation')](https://www.rics-notebook.com/blog/Quantum/QuantumFood)
+[![Dont Starve our Own Nation](/articleimage/Relations/IndustrialRevival.webp 'How Globalization Solves Starvation')](https://www.rics-notebook.com/blog/Quantum/QuantumFood)
 
