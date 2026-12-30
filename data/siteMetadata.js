@@ -2,7 +2,7 @@
   title: 'Gov Con',
   author: 'Gov Con',
   headerTitle: `Gov Cons Guide to Government Contracting`,
-  description: `The Guide To government Contracting!`,
+  description: `The guide to government contracting: registration, proposals, compliance and contract administration.`,
   language: 'en-us',
   theme: 'dark', // system, dark or light
   siteUrl: 'https://www.govcon.me',
@@ -12,7 +12,7 @@
   socialBanner: '/logoo.webp',
   email: 'eric@quantumcybersolutions.com',
   github: 'https://github.com/ericdequ',
-  twitter: 'https://twitter.com/qcsolutionss',
+  twitter: 'https://twitter.com/RobotRicx',
   facebook: '',
   youtube: '',
   linkedin: '',

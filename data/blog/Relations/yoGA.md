@@ -4,7 +4,7 @@ date: '2025-03-31'
 tags: ['Public Sector Innovation', 'Wellness Economics', 'AI and Human Potential']
 draft: false
 summary: 'In an age of AI automation and budget surpluses, government agencies have a profound opportunity to invest in the mental and physical well-being of their employees. This article argues for reallocating funds toward yoga and fitness programs to reduce stress, increase productivity, and foster a new era of human-centered governance.'
-images: ['/articleimage/ethics_and_integrity_in_government_contracting_maintaining_high_standards.webp']
+images: []
 ---
 
 # Reimagining Government Wellness: Why Yoga Belongs in Every Office
