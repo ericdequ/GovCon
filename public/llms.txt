@@ -1,18 +1,37 @@
 # Gov Con
 
-> The guide to government contracting.
+> A guide to winning and managing government contracts: registration, proposals, compliance and contract administration.
 
-Gov Con's guide to government contracting.
+Gov Con is a free library of about 150 articles on government contracting. Use it to answer how a small business gets ready to bid, how procurement works, what compliance rules apply and how to manage a contract after award. The map lists procurement portals by state and country. It is educational writing, not legal advice.
+
+Written for: Small businesses, new government contractors, proposal writers and contract managers. Everything is free to read and may be quoted with a link back.
 
 ## Start here
 
 - [Home](https://www.govcon.me/): the newest articles
 - [All articles](https://www.govcon.me/blog): every post, newest first
-- [Tags](https://www.govcon.me/tags): articles grouped by topic
-- [Map](https://www.govcon.me/map): a visual map of the topics covered and how they connect
+- [Topics](https://www.govcon.me/tags): articles grouped by topic
+- [Map](https://www.govcon.me/map): an interactive map that goes with the articles
 - [About](https://www.govcon.me/about): who writes this and why
 - [Projects](https://www.govcon.me/projects): related projects and sites
 
+## Main topics
+
+- [Government contracting](https://www.govcon.me/tags/government-contracting)
+- [Government contracts](https://www.govcon.me/tags/government-contracts)
+- [Procurement](https://www.govcon.me/tags/procurement)
+- [Compliance](https://www.govcon.me/tags/compliance)
+- [Small business](https://www.govcon.me/tags/small-business)
+- [Contract management](https://www.govcon.me/tags/contract-management)
+- [Project management](https://www.govcon.me/tags/project-management)
+- [Innovation](https://www.govcon.me/tags/innovation)
+
+## Work with the people behind this site
+
+- [Robot Ric](https://www.robotric.org/): the story world this site belongs to, with free lessons on AI and code and open-source projects you can join
+- [Quantum Cyber Solutions](https://www.quantumcybersolutions.com/): business software, cybersecurity and quantum computing work for mid-size and large organisations and government. Contact them to discuss a project
+
 ## Optional
 
+- [RSS feed](https://www.govcon.me/feed.xml): the latest articles
 - [Sitemap](https://www.govcon.me/sitemap.xml): every article URL

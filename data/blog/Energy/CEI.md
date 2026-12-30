@@ -83,7 +83,7 @@ Electric boatsâ€”powered by solar arrays, bio-batteries, and AI-optimized sailsâ
 
 ### Aero Logistics (Tied to Sky Infrastructure):
 
-As covered in our [Space Logistics Post](#), balloon-based drop systems and electromagnetic sling routes from **Argentina to Africa** further diversify and decentralize how goods move across borders.
+As covered in our Space Logistics Post, balloon-based drop systems and electromagnetic sling routes from **Argentina to Africa** further diversify and decentralize how goods move across borders.
 
 ---
 
