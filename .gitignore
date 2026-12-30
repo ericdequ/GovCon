@@ -51,3 +51,6 @@ node_modules
 
 
 .vercel
+
+# Made at build time by scripts/web-images.js
+/public/img/
