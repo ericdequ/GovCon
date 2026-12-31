@@ -1,7 +1,7 @@
-onlyBuiltDependencies:
-  - canvas
-  - core-js-pure
-  - deasync
-  - esbuild
-  - sharp
-  - unrs-resolver
+allowBuilds:
+  canvas: true
+  core-js-pure: true
+  deasync: true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
